@@ -14,7 +14,7 @@ Para definir los constructores se emplea la siguiente sintaxis:
          [modifVisibilidad] nombreConstructor (listaParámetros) [throws listaExcepciones]
          {
          }
-CÓMO CREAR CONSTRUCTORES EN JAVA. EJERCICIOS EJEMPLOS RESUELTOS.
+CÓMO CREAR CONSTRUCTORES 
 
 Los constructores de una clase son fragmentos de código que sirven para inicializar un objeto a un estado determinado. Una clase puede carecer de constructor, pero esto no es lo más habitual. Normalmente todas nuestras clases llevarán constructor. En un constructor es frecuente usar un esquema de este tipo:
 Ejemplo:
